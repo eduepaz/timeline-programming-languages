@@ -1,0 +1,178 @@
+export type Language = {
+    id: string;
+    year: number;
+    name: string;
+    evolution: string;
+    innovations: string;
+};
+
+export const languages: Language[] = [
+    {
+        id: "fortran",
+        year: 1957,
+        name: "Fortran",
+        evolution: "Criada por John Backus na IBM. O nome vem de Formula Translation. O objetivo era criar uma alternativa mais prática e rápida do que a linguagem assembly para cálculos científicos e matemáticos complexos. ",
+        innovations: "Foi a primeira linguagem de programação de alto nível amplamente utilizada e o primeiro compilador otimizador da história. ",
+    },
+    {
+        id: "lisp",
+        year: 1958,
+        name: "Lisp",
+        evolution: "Criada por John McCarthy no MIT. O nome deriva de LISt Processing. Nasceu voltada para a pesquisa pioneira em Inteligência Artificial. Curiosidade: é a segunda linguagem de alto nível mais antiga ainda em uso. ",
+        innovations: "Introduziu o conceito de programação funcional, uso intenso de recursão, gerenciamento automático de memória (o primeiro Garbage Collector) e estruturas de dados em forma de árvore. ",
+    },
+    {
+        id: "algol",
+        year: 1960,
+        name: "Algol 60",
+        evolution: "Criada por um comitê internacional de cientistas da computação (ALGOrithmic Language). O objetivo era criar uma linguagem universal para descrever algoritmos acadêmicos. ",
+        innovations: "Introduziu o escopo léxico (variáveis locais), blocos de código (begin/end) e foi a primeira linguagem a ter sua sintaxe formalmente definida (usando a forma Backus-Naur - BNF). ",
+    },
+    {
+        id: "cobol",
+        year: 1960,
+        name: "COBOL",
+        evolution: "Criada pelo comitê CODASYL, com forte influência do trabalho de Grace Hopper. O objetivo era criar uma linguagem voltada para negócios, finanças e sistemas administrativos de empresas e governos. ",
+        innovations: "Introduziu uma sintaxe extremamente verbosa e semelhante ao inglês comum, permitindo que gestores e pessoas não-técnicas conseguissem ler e entender partes da lógica de negócios do código. ",
+    },
+    {
+        id: "apl",
+        year: 1962,
+        name: "APL",
+        evolution: "Criada por Kenneth Iverson em Harvard/IBM (A Programming Language). Originalmente, não era para ser executada em computadores, mas sim uma notação matemática no papel para ensinar álgebra. ",
+        innovations: "Introduziu o paradigma de programação orientada a arrays matemáticos. Usava símbolos gráficos tão únicos que exigia teclados físicos especiais para ser digitada. ",
+    },
+    {
+        id: "snobol",
+        year: 1962,
+        name: "SNOBOL",
+        evolution: "Criada por David Farber, Ralph Griswold e Ivan Polonsky no Bell Labs. O foco era estrito e específico: manipulação de textos. ",
+        innovations: "Inovou profundamente no conceito de correspondência de padrões (pattern matching) em strings de texto, sendo precursora espiritual das Expressões Regulares (Regex) que usamos hoje. ",
+    },
+    {
+        id: "basic",
+        year: 1964,
+        name: "BASIC",
+        evolution: "Criada por John Kemeny e Thomas Kurtz no Dartmouth College. O objetivo era democratizar o acesso aos computadores para estudantes de áreas não-científicas (artes, humanidades). ",
+        innovations: "Foco absoluto na facilidade de uso e aprendizado. Introduziu o primeiro ambiente de tempo de compartilhamento interativo para o usuário final, impulsionando a futura revolução dos microcomputadores pessoais. ",
+    },
+    {
+        id: "pl/i",
+        year: 1964,
+        name: "PL/I",
+        evolution: "Criada pela IBM (Programming Language One). A ambição era criar a \"linguagem definitiva\" que substituísse tanto o Fortran (uso científico) quanto o COBOL (uso comercial).",
+        innovations: "Introduziu o conceito moderno de tratamento de exceções e múltiplas tarefas concorrentes (multitasking) diretamente no design da linguagem. ",
+    },
+    {
+        id: "simula67",
+        year: 1967,
+        name: "Simula 67",
+        evolution: "Criada pelos noruegueses Ole-Johan Dahl e Kristen Nygaard. O objetivo original era fazer simulações complexas, como controle de tráfego de navios. ",
+        innovations: "Uma das linguagens mais importantes da história. Introduziu o paradigma de Programação Orientada a Objetos (POO), trazendo pela primeira vez os conceitos de classes, objetos, herança e polimorfismo. ",
+    },
+    {
+        id: "algol68",
+        year: 1968,
+        name: "Algol 68",
+        evolution: "Sucessora do Algol 60, criada pela IFIP. Seu objetivo era ser uma linguagem generalista e ortogonal (onde qualquer recurso poderia ser combinado com qualquer outro sem restrições arbitrárias). ",
+        innovations: "Introduziu o conceito de fatiamento de arrays (slicing), sobrecarga de operadores e estruturas de controle flexíveis. Apesar de complexa demais na época, influenciou o C e o C++. ",
+    },
+    {
+        id: "pascal",
+        year: 1970,
+        name: "Pascal",
+        evolution: "Criada pelo suíço Niklaus Wirth (que dá nome à famosa lei de Wirth). Nomeada em homenagem ao matemático Blaise Pascal, foi projetada para forçar boas práticas de programação em estudantes universitários. ",
+        innovations: "Solidificou e popularizou o paradigma da Programação Estruturada, eliminando a dependência de comandos GOTO que geravam códigos confusos na época. ",
+    },
+    {
+        id: "c",
+        year: 1972,
+        name: "C",
+        evolution: "Criada por Dennis Ritchie no Bell Labs para poder reescrever o sistema operacional Unix, que antes era feito em assembly. ",
+        innovations: "Uniu a eficiência do baixo nível (acesso direto à memória via ponteiros) com estruturas de alto nível. É a \"linguagem-mãe\" da computação moderna; sua sintaxe baseou dezenas de outras (C++, Java, C#, etc.). ",
+    },
+    {
+        id: "prolog",
+        year: 1972,
+        name: "Prolog",
+        evolution: "Criada por Alain Colmerauer e Robert Kowalski na França. O nome vem de PROgramming in LOGic. Focada no processamento de linguagem natural e IA. ",
+        innovations: "Introduziu o paradigma de programação lógica (declarativa). Você não diz ao computador como fazer algo, mas sim dá regras lógicas e fatos, e o sistema deduce a resposta por conta própria. ",
+    },
+    {
+        id: "smalltalk",
+        year: 1972,
+        name: "Smalltalk",
+        evolution: "Criada por Alan Kay, Dan Ingalls e Adele Goldberg no Xerox PARC. Criada baseada na ideia de que a computação deveria ser intuitiva e visual. ",
+        innovations: "A primeira linguagem puramente Orientada a Objetos (onde absolutamente tudo é um objeto). Também foi a primeira a vir com uma Interface Gráfica de Usuário (GUI) interativa com janelas e mouse. ",
+    },
+    {
+        id: "ada",
+        year: 1980,
+        name: "Ada",
+        evolution: "Criada por Jean Ichbiah sob encomenda do Departamento de Defesa dos EUA para unificar centenas de linguagens usadas pelos militares. Nomeada em homenagem a Ada Lovelace, a primeira programadora da história. ",
+        innovations: "Introduziu recursos fortíssimos de tipagem estática e concorrência nativa, focada na construção de sistemas críticos onde falhas são inaceitáveis (aviação, controle de trens, mísseis). ",
+    },
+    {
+        id: "cpp",
+        year: 1985,
+        name: "C++",
+        evolution: "Criada por Bjarne Stroustrup. Originalmente chamada de \"C com Classes\". O objetivo era adicionar os recursos organizacionais da Orientação a Objetos do Simula 67 à velocidade da linguagem C. ",
+        innovations: "Popularizou a Programação Orientada a Objetos em softwares de altíssimo desempenho (motores gráficos de jogos, sistemas operacionais, browsers). ",
+    },
+    {
+        id: "erlang",
+        year: 1986,
+        name: "Erlang",
+        evolution: "Criada por Joe Armstrong na fabricante de telecomunicações Ericsson. O objetivo era controlar switches de telefone que não podiam sair do ar sob nenhuma hipótese. ",
+        innovations: "Introduziu o modelo de Atores para concorrência e a capacidade de atualizar o código de um programa em tempo real, enquanto ele está rodando (hot swapping), garantindo tolerância a falhas massiva. ",
+    },
+    {
+        id: "haskell",
+        year: 1990,
+        name: "Haskell",
+        evolution: "Criada por um comitê para ser a padronização definitiva das linguagens funcionais. Nomeada em homenagem ao lógico Haskell Curry. ",
+        innovations: "Linguagem puramente funcional e de tipagem fortíssima. Introduziu a avaliação preguiçosa (lazy evaluation), onde o código só é processado no exato milissegundo em que o resultado é estritamente necessário, permitindo lidar com listas infinitas de dados. ",
+    },
+    {
+        id: "java",
+        year: 1995,
+        name: "Java",
+        evolution: "Criada por James Gosling na Sun Microsystems. O mascote (Duke) e o nome vieram da paixão dos desenvolvedores por café. O objetivo era criar código para decodificadores de TV a cabo. ",
+        innovations: "Introduziu o conceito de Write Once, Run Anywhere (WORA) através da Máquina Virtual Java (JVM). Permitiu que o mesmo código rodasse em Windows, Mac, Linux ou celulares sem precisar ser reescrito. ",
+    },
+    {
+        id: "csharp",
+        year: 2000,
+        name: "C#",
+        evolution: "Criada por Anders Hejlsberg na Microsoft como uma resposta direta ao Java, integrando-se perfeitamente com a plataforma .NET. ",
+        innovations: "Introduziu posteriormente inovações gigantescas como o LINQ (que permite fazer consultas em bancos de dados ou arrays diretamente na sintaxe da linguagem) e foi pioneira no uso moderno do async/await.",
+    },
+    {
+        id: "scala",
+        year: 2004,
+        name: "Scala",
+        evolution: "Criada por Martin Odersky (Scalable Language). O objetivo era resolver queixas sobre a verbosidade do Java. ",
+        innovations: "Inovou ao unir o paradigma Orientado a Objetos com a Programação Funcional pesada na mesma sintaxe, rodando em cima da JVM do Java para aproveitar todo o ecossistema existente. ",
+    },
+    {
+        id: "go",
+        year: 2009,
+        name: "Go",
+        evolution: "Criada na Google por lendas da computação (Ken Thompson e Rob Pike). O objetivo era resolver problemas de escala interna do Google, com compilação ultrarrápida. ",
+        innovations: "Concorrência simplificada e nativa através de Goroutines e Channels, tornando o processamento paralelo muito mais fácil e consumindo frações de memória se comparado a threads tradicionais. ",
+    },
+    {
+        id: "rust",
+        year: 2010,
+        name: "Rust",
+        evolution: "Criada por Graydon Hoare na Mozilla. Desenvolvida para resolver o maior problema histórico do C/C++: falhas de segurança envolvendo gerenciamento de memória. ",
+        innovations: "Introduziu o conceito de Ownership (posse) e Borrowing (empréstimo). O compilador do Rust garante matematicamente que o sistema nunca terá falhas de memória (como segfaults), sem usar Garbage Collector, mantendo a performance idêntica ao C. ",
+    },
+    {
+        id: "elixir",
+        year: 2011,
+        name: "Elixir",
+        evolution: "Criada pelo brasileiro José Valim. O objetivo era trazer a sintaxe amigável e produtiva do Ruby para o ecossistema paralelo e tolerante a falhas do Erlang. ",
+        innovations: "Popularizou a programação concorrente e funcional para o desenvolvimento web moderno. Trouxe o macro-sistema (metaprogramming), permitindo que os desenvolvedores estendessem a própria linguagem. ",
+    },
+];
